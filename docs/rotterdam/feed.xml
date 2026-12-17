@@ -22,6 +22,31 @@
   <itunes:category text="Government"/>
   <itunes:explicit>false</itunes:explicit>
   <item>
+    <title>Commissie Onderwijs & Samenleven 16-12-2026</title>
+    <link>https://gemeenteraad.rotterdam.nl</link>
+    <description><![CDATA[Vergadering gemeente Rotterdam - 16 december 2026
+
+Agenda:
+• Concept programma
+
+Hoofdstukken:
+• 00:00 Concept programma
+
+---
+Raadslens maakt lokale democratie toegankelijk. We zetten raadsvergaderingen automatisch om naar een podcast.
+
+De verwerking gebeurt volledig automatisch. Wij zijn niet verantwoordelijk voor de inhoud van de vergadering zelf. De originele uitzending vind je op https://gemeenteraad.rotterdam.nl.
+
+Raadslens is een onafhankelijk initiatief, zonder politieke kleur en zonder commercieel belang.
+
+Vragen, feedback of een fout gevonden? Mail naar raadslens@gmail.com]]></description>
+    <pubDate>Wed, 16 Dec 2026 03:00:00 +0000</pubDate>
+    <enclosure url="https://pub-adbd8382dc214647bb3e307524dd94d6.r2.dev/rotterdam/20261216_1.mp3" type="audio/mpeg" length="29982726"/>
+    <guid isPermaLink="false">rotterdam-20261216_1</guid>
+    <itunes:duration>0:53:40</itunes:duration>
+    <itunes:image href="https://raadslens-creator.github.io/raadslens/logo-rotterdam.png"/>
+  </item>
+  <item>
     <title>Subcommissie Bestuur Openbaar Onderwijs (BOOR) 14-12-2026</title>
     <link>https://gemeenteraad.rotterdam.nl</link>
     <description><![CDATA[Vergadering gemeente Rotterdam - 14 december 2026
